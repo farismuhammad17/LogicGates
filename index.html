@@ -25,6 +25,7 @@ limitations under the License.
 
     <link rel="stylesheet" href="styles/main.css">
     <link rel="stylesheet" href="styles/spawner.css">
+    <link rel="stylesheet" href="styles/infobox.css">
 </head>
 <body>
     <canvas id="circuitCanvas"></canvas>
@@ -72,6 +73,12 @@ limitations under the License.
         </div>
 
         <button class="cancel-btn footer-cancel" onclick="toggleSpawnMenu(false)">Cancel</button>
+    </div>
+
+    <input type="checkbox" id="close-info" class="info-toggle">
+    <div id="infoBox">
+        <label for="close-info" class="close-btn">&times;</label>
+        <p><strong>Hello!</strong> This is a short introduction to LogicGates: to create a new element, press "N", to toggle delete mode, press "d". Any further information is available in the <a href="https://github.com/farismuhammad17/LogicGates" target="_blank">project README</a>.</p>
     </div>
 
     <script src="scripts/canvas.js"></script>
