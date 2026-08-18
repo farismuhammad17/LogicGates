@@ -47,6 +47,10 @@ body, html {
     font-family: sans-serif;
 }
 
+a {
+    color: var(--fg-color);
+}
+
 canvas {
     display: block;
     width: 100vw;

@@ -14,6 +14,13 @@ A small browser tool to simulate logical gates, fit with input and output nodes,
 * **Input & Output:** Obviously, input has to be taken and output should be shown. This is achieved by simple nodes; the input node can be clicked and flipped, while the output node can simple take in some current and display the value on it.
 * **Buses:** If you were building something that required multiple inputs/outputs, it is a pain to organised multiple of the aforementioned I/O nodes. Buses are the same as inputs and outputs, except the user may choose whether the bus is input or output, as well as how many inputs or outputs are present. This merely helps with organisation.
 
+## Controls
+
+The program is mostly mouse controlled, but require the keyboard for certain actions.
+
+* **Create new element:** Press "N" (case insensitive) to bring up a menu.
+* **Delete element:** Press "d" to toggle "Delete mode"
+
 ---
 
 *This project is licensed under the Apache 2.0 license. See [LICENSE](./LICENSE) for more details.*
