@@ -1,0 +1,85 @@
+<!--
+=====================================================================
+Copyright 2026 Faris Muhammad
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+=====================================================================
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogicGates</title>
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/spawner.css">
+</head>
+<body>
+    <canvas id="circuitCanvas"></canvas>
+
+    <div id="spawnMenu">
+        <h3>Add New Element</h3>
+
+        <div class="menu-sections" id="mainSpawnItems">
+            <div class="menu-section">
+                <span class="section-title">Nodes</span>
+                <div class="section-grid">
+                    <button onclick="spawnInput()">Input</button>
+                    <button onclick="spawnOutput()">Output</button>
+                    <button onclick="showBusConfig()">Bus</button>
+                </div>
+            </div>
+
+            <div class="menu-section">
+                <span class="section-title">Gates</span>
+                <div class="section-grid">
+                    <button onclick="spawnGate('AND')">AND</button>
+                    <button onclick="spawnGate('OR')">OR</button>
+                    <button onclick="spawnGate('NOT')">NOT</button>
+                    <button onclick="spawnGate('XOR')">XOR</button>
+                    <button onclick="spawnGate('NAND')">NAND</button>
+                    <button onclick="spawnGate('NOR')">NOR</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="busConfigModal" style="display: none;">
+            <label>Bus Type:</label>
+            <select id="busTypeSelect">
+                <option value="INPUT">Input (Source)</option>
+                <option value="OUTPUT">Output (Sink)</option>
+            </select>
+
+            <label>Bit Width (Channels):</label>
+            <input type="number" id="busWidthInput" value="4" min="1" max="16">
+
+            <div class="config-actions">
+                <button onclick="confirmSpawnBus()">Spawn</button>
+                <button class="cancel-btn" onclick="hideBusConfig()">Back</button>
+            </div>
+        </div>
+
+        <button class="cancel-btn footer-cancel" onclick="toggleSpawnMenu(false)">Cancel</button>
+    </div>
+
+    <script src="scripts/canvas.js"></script>
+    <script src="scripts/spawner.js"></script>
+    <script src="scripts/wire.js"></script>
+    <script src="scripts/input.js"></script>
+    <script src="scripts/output.js"></script>
+    <script src="scripts/bus.js"></script>
+    <script src="scripts/gate.js"></script>
+</body>
+</html>
