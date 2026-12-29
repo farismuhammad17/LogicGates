@@ -62,3 +62,22 @@ canvas {
 canvas:active {
     cursor: grabbing;
 }
+
+#brand {
+    position: fixed;
+    top: 1.5rem;
+    left: 2rem;
+    color: #ffffff;
+    font-family: "JetBrains Mono", "Cascadia Code", "SF Mono", Consolas, monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.7;
+    text-decoration: none;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+    z-index: 998;
+}
+
+#brand:hover {
+    text-decoration: underline;
+}
